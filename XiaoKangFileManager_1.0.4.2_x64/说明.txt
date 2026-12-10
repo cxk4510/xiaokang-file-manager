@@ -1,0 +1,9 @@
+本目录是「小康文件管家」v1.0.4.2 便携版的非可执行文件清单。
+
+受 GitHub 单文件 100MB 限制，主程序「小康文件管家.exe」（约 180MB）与核心资源
+resources/app.asar（约 90MB）无法直接存放于仓库，完整程序请到 Releases 下载：
+
+  https://github.com/cxk4510/xiaokang-file-manager/releases
+
+下载 XiaoKangFileManager_1.0.4.2_x64.zip，解压后双击「小康文件管家.exe」即可使用
+（免安装，仅支持 64 位 Windows；免费软件，无需注册或购买）。
