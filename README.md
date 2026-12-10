@@ -3,7 +3,7 @@
 > Windows 文件工具：**预览、编辑、格式转换、全文搜索** —— 跟文件有关的事，一个窗口就能做完。
 
 **官网（始终最新，免费下载）：<https://xiaokangnb.icu/apps/quick-viewer>**
-**当前版本 v1.0.4.0**：[GitHub Releases 下载](../../releases/tag/v1.0.4.0)
+**当前版本 v1.0.4.2**：[GitHub Releases 下载](../../releases/tag/v1.0.4.2)
 
 ![小康文件管家主界面](docs/img/filekeeper.png)
 
@@ -39,7 +39,7 @@
 
 ## 下载
 
-- **GitHub Releases**：[v1.0.4.0](../../releases/tag/v1.0.4.0)（附件 zip 解压后得到安装包，双击安装）
+- **GitHub Releases**：[v1.0.4.2](../../releases/tag/v1.0.4.2)（附件 zip 解压后双击「小康文件管家.exe」免安装使用）
 - **官网**：<https://xiaokangnb.icu/apps/quick-viewer>（始终最新）
 
 ## 系统要求
@@ -66,3 +66,25 @@ docx 是基础编辑，保存按简化格式重写，复杂样式和图片会丢
 ## 反馈
 
 没找到想知道的？官网底部「**加入交流群**」问一句：<https://xiaokangnb.icu>
+
+---
+
+# 浮桌岛 —— 桌面整理 · 悬浮面板
+
+> 桌面太乱、文件太多？浮桌岛把桌面变成一座座「岛」：自动收纳、随手切换、贴边即用。
+
+**官网（免费下载）：<https://xiaokangnb.icu>**
+
+### 它能做什么
+
+- **模块自动收纳**：应用 / 文件夹 / 文件 / 图片 / 视频，按格式自动归位；模块和其中收纳的格式都能自定义
+- **收纳栏**：随手建一个收纳栏，把散落的文件拖进去，桌面瞬间清爽
+- **贴边图标 + 长条面板**：常用应用 dock 化，贴边即用
+- **任意文件夹当桌面**：贴边切换器上一点，整个桌面直接切到那个文件夹
+
+| | |
+|---|---|
+| ![浮桌岛全景](docs/ftd/ftd-desktop.png) | ![模块自动收纳](docs/ftd/ftd-modules.jpg) |
+| ![收纳栏](docs/ftd/ftd-shounalan.jpg) | ![任意文件夹当桌面](docs/ftd/ftd-switch.jpg) |
+
+![贴边图标 · 长条面板](docs/ftd/ftd-dock.jpg)
