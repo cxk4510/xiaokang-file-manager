@@ -40,7 +40,7 @@
 ## 下载
 
 - **GitHub Releases**：[v1.0.4.2](../../releases/tag/v1.0.4.2)（附件 zip 解压后双击「小康文件管家.exe」免安装使用）
-- **官网**：<https://xiaokangnb.icu/apps/quick-viewer>（始终最新）
+- **官网**：<https://xiaokangnb.icu>（始终最新）
 
 ## 系统要求
 
