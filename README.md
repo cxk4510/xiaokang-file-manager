@@ -3,7 +3,7 @@
 > Windows 文件工具：**预览、编辑、格式转换、全文搜索** —— 跟文件有关的事，一个窗口就能做完。
 
 **官网（始终最新，免费下载）：<https://xiaokangnb.icu/apps/quick-viewer>**
-**当前版本 v1.0.4.2**：[GitHub Releases 下载](../../releases/tag/v1.0.4.2)
+**当前版本 v1.0.5.0**：[GitHub Releases 下载](../../releases/tag/v1.0.5.0)
 
 ![小康文件管家主界面](docs/img/filekeeper.png)
 
@@ -39,7 +39,7 @@
 
 ## 下载
 
-- **GitHub Releases**：[v1.0.4.2](../../releases/tag/v1.0.4.2)（附件 zip 解压后双击「小康文件管家.exe」免安装使用）
+- **GitHub Releases**：[v1.0.5.0](../../releases/tag/v1.0.5.0)（安装版 zip 解压后双击安装包按提示安装；便携版 zip 解压后双击「小康文件管家.exe」免安装使用）
 - **官网**：<https://xiaokangnb.icu>（始终最新）
 
 ## 系统要求
